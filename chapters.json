@@ -1,0 +1,58 @@
+[
+  {
+    "title": "1. Trade-Offs in Data Systems Architecture",
+    "file": "chapters/01-architecture.md"
+  },
+  {
+    "title": "2. Defining Nonfunctional Requirements",
+    "file": "chapters/02-requirements.md"
+  },
+  {
+    "title": "3. Data Models and Query Languages",
+    "file": "chapters/03-models.md"
+  },
+  {
+    "title": "4. Storage and Retrieval",
+    "file": "chapters/04-storage.md"
+  },
+  {
+    "title": "5. Encoding and Evolution",
+    "file": "chapters/05-encoding.md"
+  },
+  {
+    "title": "6. Replication",
+    "file": "chapters/06-replication.md"
+  },
+  {
+    "title": "7. Sharding",
+    "file": "chapters/07-sharding.md"
+  },
+  {
+    "title": "8. Transactions",
+    "file": "chapters/08-transactions.md"
+  },
+  {
+    "title": "9. The Trouble with Distributed Systems",
+    "file": "chapters/09-failures.md"
+  },
+  {
+    "title": "10. Consistency and Consensus",
+    "file": "chapters/10-consensus.md"
+  },
+  {
+    "title": "11. Batch Processing",
+    "file": "chapters/11-batch.md"
+  },
+  {
+    "title": "12. Stream Processing",
+    "file": "chapters/12-streams.md"
+  },
+  {
+    "title": "13. A Philosophy of Streaming Systems",
+    "file": "chapters/13-dataflow.md"
+  },
+  {
+    "title": "14. Doing the Right Thing",
+    "file": "chapters/14-responsibility.md"
+  }
+]
